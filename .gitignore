@@ -1,0 +1,9 @@
+.venv/
+.DS_Store
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+data/
+# 인증키가 들어가므로 커밋 금지. config.yaml.example 를 참고해 로컬에서 작성.
+config.yaml

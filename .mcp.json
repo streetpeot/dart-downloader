@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "dart": {
+      "command": "/Volumes/삼성SSD_2TB/Agents/DartDownloader/.venv/bin/python",
+      "args": ["-m", "dart_tool.mcp_server"],
+      "cwd": "/Volumes/삼성SSD_2TB/Agents/DartDownloader",
+      "env": {}
+    }
+  }
+}
